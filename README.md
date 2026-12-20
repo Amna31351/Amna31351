@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Amna!
+Welcome to my GitHub!
 
-<!--
-**Amna31351/Amna31351** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in business operations, project coordination, reporting, and business analysis.
 
-Here are some ideas to get you started:
+I enjoy working with data, keeping things organized, and finding practical ways to make work easier and more efficient.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently building my skills through hands-on projects involving data analysis, business reporting, and performance dashboards.
+
+I'm interested in
+Business Operations
+Project Coordination
+Reporting and Data Analysis
+Business Process Improvement
+Administrative Support
+Business Analysis
+
+My Projects
+I use this space to share projects that help me practice my skills, explore business questions, and learn how data can support better decisions.
+
+I'm always open to learning, improving, and connecting with others in the field.
+
+Thanks for visiting my profile!
