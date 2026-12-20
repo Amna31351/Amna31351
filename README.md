@@ -1,23 +1,25 @@
 Hi, I'm Amna!
 Welcome to my GitHub!
 
-I'm interested in business operations, project coordination, reporting, and business analysis.
+I hold a Bachelor's degree in Business Analytics and Information Systems. I'm interested in business operations, project coordination, reporting, and business analysis.
 
-I enjoy working with data, keeping things organized, and finding practical ways to make work easier and more efficient.
+I enjoy working with data, organizing information, preparing reports, and finding practical ways to make everyday processes run more smoothly.
 
-I'm currently building my skills through hands-on projects involving data analysis, business reporting, and performance dashboards.
+Through my projects, I enjoy putting what I've learned into practice, exploring business problems, and understanding how data can support better decisions.
 
-I'm interested in
+Areas of Interest
+
 Business Operations
 Project Coordination
-Reporting and Data Analysis
-Business Process Improvement
-Administrative Support
 Business Analysis
+Reporting and Data Analysis
+Process Improvement
+Administrative Support
 
 My Projects
-I use this space to share projects that help me practice my skills, explore business questions, and learn how data can support better decisions.
 
-I'm always open to learning, improving, and connecting with others in the field.
+I share projects related to data analysis, business reporting, dashboards, and business performance.
+
+I'm always happy to learn something new, improve my skills, and connect with others who share similar interests.
 
 Thanks for visiting my profile!
