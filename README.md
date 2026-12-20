@@ -5,16 +5,16 @@ I hold a Bachelor's degree in Business Analytics and Information Systems. I'm in
 
 I enjoy working with data, organizing information, preparing reports, and finding practical ways to make everyday processes run more smoothly.
 
-Through my projects, I enjoy putting what I've learned into practice, exploring business problems, and understanding how data can support better decisions.
+Through my projects, I put what I've learned into practice, explore business problems, and understand how data can support better decisions.
 
 Areas of Interest
 
-Business Operations
-Project Coordination
-Business Analysis
-Reporting and Data Analysis
-Process Improvement
-Administrative Support
+Business Operations,
+Project Coordination,
+Business Analysis,
+Reporting and Data Analysis,
+Process Improvement,
+and Administrative Support
 
 My Projects
 
